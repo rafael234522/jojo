@@ -1,0 +1,31 @@
+body {
+    font-family: Arial;
+    background-color: #121212;
+    color: rgb(255, 0, 0);
+    text-align: center;
+}
+
+header {
+    background-color: #500bcf;
+    padding: 20px;
+}
+
+.produto {
+    border: 1px solid #f703c2;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+button {
+    background-color: #00ff88;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #00cc6a;
+}
